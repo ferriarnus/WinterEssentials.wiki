@@ -1,3 +1,3 @@
 An item for easy travel through snowy places. While walking on "Snow" blocks, you gain a movement speed boost. You are also able to walk over any "Powdered Snow" block (and are immune to the "freezing" effect).
 # Recipe
-![](https://imgur.com/9m8Dxkp)
+![](<blockquote class="imgur-embed-pub" lang="en" data-id="9m8Dxkp" data-context="false" ><a href="//imgur.com/9m8Dxkp"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)

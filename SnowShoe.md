@@ -2,4 +2,4 @@ A crafting item used to create [SnowShoes](https://github.com/ferriarnus/WinterE
 ## Recipe
 ![](https://i.ibb.co/v4DZYJS/2022-01-04-10-46-57.png)
 ## The "SnowShoe" upgrade
-The item can be applied to any kind of boots to give them the "SnowShoe" upgrade. This upgrade grants boots the ability to walk over powdered snow, but does not protected you from the "freezing" effect. It also does not have the speed boost [SnowShoes](https://github.com/ferriarnus/WinterEssentials/wiki/SnowShoes) has.
+The item can be applied in the smithing table to any kind of boots to give them the "SnowShoe" upgrade. This upgrade grants boots the ability to walk over powdered snow, but does not protected you from the "freezing" effect. It also does not have the speed boost [SnowShoes](https://github.com/ferriarnus/WinterEssentials/wiki/SnowShoes) has.

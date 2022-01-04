@@ -11,7 +11,7 @@ This mods adds 4 new blocks (for now):
 * SnowShoe
 * SnowShoes
 * Skates
-* Snow Pouch
+* [Snow Pouch](https://github.com/ferriarnus/WinterEssentials/wiki/Snow-Pouch)
 
 ## **Biome changes**
 There are also some tweaks to the existing biomes/weather. All biomes, even deserts, have a change for snow. But this snow will melt over time if it stops snowing.

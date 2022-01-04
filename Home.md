@@ -9,7 +9,7 @@ This mods adds 2 new blocks (for now):
 ## **Items**
 This mods adds 4 new blocks (for now):
 * [SnowShoe](https://github.com/ferriarnus/WinterEssentials/wiki/SnowShoe)
-* SnowShoes
+* [SnowShoes](https://github.com/ferriarnus/WinterEssentials/wiki/SnowShoes)
 * Skates
 * [Snow Pouch](https://github.com/ferriarnus/WinterEssentials/wiki/Snow-Pouch)
 

@@ -4,7 +4,7 @@ Winter Essentials aims to be a fun vanilla+ mod with some new winter-themed addi
 ## Blocks
 This mods adds 2 new blocks (for now):
 * [Powdered Snowlayer](https://github.com/ferriarnus/WinterEssentials/wiki/Powderd-Snowlayer)
-* Melting Snow
+* [Melting Snow](https://github.com/ferriarnus/WinterEssentials/wiki/Melting-Snow)
 
 ## **Items**
 This mods adds 4 new blocks (for now):

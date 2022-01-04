@@ -22,4 +22,12 @@ Snow can "grow" while snowing, up to a maximum of 4 layers.
 Due to time constraints for MMD and the massive biome changes of 1.18.1, certain ideas have not been implemented.
 * Powdered snow Features, some nice surprise traps
 * New Snow wasteland biome with frozen trees
-* Permafrost, a block that spawn under snow biomes. When breaking you have a chance to get "prehistoric" items like bones, leather, rotten flesh, metal nuggets and gems
+* Permafrost, a block that spawn under snow biomes. When breaking you have a chance to get "prehistoric" items like bones, leather, rotten flesh, metal
+nuggets and gems
+* Cold/Freezing debuff when walking through cold biomes/standing on snow.
+* Clothes to counter the debuff
+* Oil lamp to counter the debuff and provide light
+* Sleeping bag
+* Throwing spear
+* Sledge + Wolf Sledge
+* Snow Storm + Blindness effect + Snow glasses to counter.

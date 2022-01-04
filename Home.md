@@ -1,5 +1,5 @@
 # **The goal**
-Winter Essentials aims to be a fun vanilla+ mod with some new winter-themed additions. It aims to increase the difficulty by making the travel in snowy biomes slightly harder by adding a new snow type [Powdered Snowlayer](https://github.com/ferriarnus/WinterEssentials/wiki/Powderd-Snowlayer), which, just like normal powdered snow, slows you down and give the "freezing" debuff.
+Winter Essentials aims to be a fun vanilla+ mod with some new winter-themed additions. It aims to increase the difficulty by making the travel in snowy biomes slightly harder by adding a new snow type, [Powdered Snowlayer](https://github.com/ferriarnus/WinterEssentials/wiki/Powderd-Snowlayer), which, just like normal powdered snow, slows you down and give the "freezing" debuff.
 
 ## Blocks
 This mods adds 2 new blocks (for now):

@@ -7,7 +7,7 @@ This mods adds 2 new blocks (for now):
 * [Melting Snow](https://github.com/ferriarnus/WinterEssentials/wiki/Melting-Snow)
 
 ## **Items**
-This mods adds 4 new blocks (for now):
+This mods adds 4 new items (for now):
 * [SnowShoe](https://github.com/ferriarnus/WinterEssentials/wiki/SnowShoe)
 * [SnowShoes](https://github.com/ferriarnus/WinterEssentials/wiki/SnowShoes)
 * [Skates](https://github.com/ferriarnus/WinterEssentials/wiki/Skates)

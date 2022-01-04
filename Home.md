@@ -17,3 +17,9 @@ This mods adds 4 new blocks (for now):
 There are also some tweaks to the existing biomes/weather. All biomes, even deserts, have a change for snow. But this snow will melt over time if it stops snowing.
 Instead of just having snow, there is a 50% change for powderd snowlayers to spawn, both while snowing and on worldgen.
 Snow can "grow" while snowing, up to a maximum of 4 layers. 
+
+## **Future additions**
+Due to time constraints for MMD and the massive biome changes of 1.18.1, certain ideas have not been implemented.
+* Powdered snow Features, some nice surprise traps
+* New Snow wasteland biome with frozen trees
+* Permafrost, a block that spawn under snow biomes. When breaking you have a chance to get "prehistoric" items like bones, leather, rotten flesh, metal nuggets and gems

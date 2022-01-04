@@ -10,7 +10,7 @@ This mods adds 2 new blocks (for now):
 This mods adds 4 new blocks (for now):
 * [SnowShoe](https://github.com/ferriarnus/WinterEssentials/wiki/SnowShoe)
 * [SnowShoes](https://github.com/ferriarnus/WinterEssentials/wiki/SnowShoes)
-* Skates
+* [Skates](https://github.com/ferriarnus/WinterEssentials/wiki/Skates)
 * [Snow Pouch](https://github.com/ferriarnus/WinterEssentials/wiki/Snow-Pouch)
 
 ## **Biome changes**

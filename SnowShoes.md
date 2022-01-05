@@ -4,4 +4,3 @@ An item for easy travel through snowy places. While walking on "Snow" blocks, yo
 
 ## ScreenShots
 ![](https://i.ibb.co/prstGx3/2022-01-04-19-33-58.png)
-![](https://i.ibb.co/1LG3jy6/2022-01-04-19-35-46.png)

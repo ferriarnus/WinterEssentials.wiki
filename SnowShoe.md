@@ -6,3 +6,4 @@ The item can be applied in the smithing table to any kind of boots to give them 
 
 ## Screenshots
 ![](https://i.ibb.co/VD7JtQ5/2022-01-04-19-35-24.png)
+![](https://i.ibb.co/1LG3jy6/2022-01-04-19-35-46.png)

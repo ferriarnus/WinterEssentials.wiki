@@ -17,7 +17,7 @@ This mods adds 4 new items (for now):
 There are also some tweaks to the existing biomes/weather. All biomes, even deserts, have a change for snow. But this snow will melt over time if it stops snowing.
 Instead of just having normal snow, there is a 50% change for [Powdered Snowlayers](https://github.com/ferriarnus/WinterEssentials/wiki/Powderd-Snowlayer) to spawn, both while snowing and on worldgen.
 Snow can "grow" while snowing, up to a maximum of 3 layers.
-These changes van be controlled in with [https://github.com/ferriarnus/WinterEssentials/wiki/Config](Config) options.
+These changes van be controlled in with [Config](https://github.com/ferriarnus/WinterEssentials/wiki/Config) options.
 ![](https://i.ibb.co/sVS1rZ8/2022-01-04-20-03-41.png)
 ![](https://i.ibb.co/jMgjD70/2022-01-04-20-42-01.png)
 

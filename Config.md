@@ -1,4 +1,4 @@
-Currently, their are 2 config options
+Currently, there are 2 config options
 ### Allow snowing in all biomes
 When true, it will snow in all biomes
 
